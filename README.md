@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Kamolchanok. Pixel flowers, a honey jar and a bee." width="900">
+  <img src="banner.svg" alt="Hi, I'm Kamolchanok. Pixel flowers, a honey jar and a bee." width="900">
 </p>
 
 I work on security tools that use AI, mostly honeypots: decoy machines that let attackers
