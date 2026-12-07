@@ -1,40 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Hi, I'm Kamolchanok. Pixel flowers, a honey jar and a bee.">
-<style>
-.sway{animation:sway 3s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
-.grow{animation:grow .6s cubic-bezier(.2,.9,.3,1.3) both}
-@keyframes grow{from{transform:scale(0)}to{transform:scale(1)}}
-.float{animation:float 3.4s ease-in-out 1s infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.bee{animation:fly 9s ease-in-out infinite}
-@keyframes fly{0%,100%{transform:translate(760px,150px)}25%{transform:translate(950px,40px)}50%{transform:translate(980px,170px)}75%{transform:translate(700px,40px)}}
-.cover{animation:slide 1.2s steps(12) .4s both}
-@keyframes slide{0%{transform:translateX(0);opacity:1}99%{transform:translateX(640px);opacity:1}100%{transform:translateX(640px);opacity:0}}
-.fade{opacity:0;animation:fade .7s ease 1.6s forwards}
-@keyframes fade{to{opacity:1}}
-.tw{animation:tw 1.8s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.cover{display:none}}
-</style>
-<defs><g id="f" shape-rendering="crispEdges"><rect x="2" y="0" width="1" height="1" fill="var(--p)"/><rect x="4" y="0" width="1" height="1" fill="var(--p)"/><rect x="1" y="1" width="5" height="1" fill="var(--p)"/><rect x="0" y="2" width="2" height="1" fill="var(--p)"/><rect x="2" y="2" width="3" height="1" fill="#F6C84C"/><rect x="5" y="2" width="1" height="1" fill="var(--q)"/><rect x="6" y="2" width="1" height="1" fill="var(--p)"/><rect x="1" y="3" width="1" height="1" fill="var(--p)"/><rect x="2" y="3" width="3" height="1" fill="#F6C84C"/><rect x="5" y="3" width="1" height="1" fill="var(--q)"/><rect x="0" y="4" width="2" height="1" fill="var(--p)"/><rect x="2" y="4" width="3" height="1" fill="var(--q)"/><rect x="5" y="4" width="2" height="1" fill="var(--p)"/><rect x="1" y="5" width="1" height="1" fill="var(--p)"/><rect x="3" y="5" width="1" height="1" fill="#3E8E5A"/><rect x="5" y="5" width="1" height="1" fill="var(--p)"/><rect x="3" y="6" width="1" height="1" fill="#3E8E5A"/><rect x="0" y="7" width="2" height="1" fill="#6CC08B"/><rect x="3" y="7" width="1" height="1" fill="#3E8E5A"/><rect x="1" y="8" width="2" height="1" fill="#6CC08B"/><rect x="3" y="8" width="1" height="1" fill="#3E8E5A"/><rect x="5" y="8" width="2" height="1" fill="#6CC08B"/><rect x="3" y="9" width="1" height="1" fill="#3E8E5A"/><rect x="4" y="9" width="2" height="1" fill="#6CC08B"/><rect x="3" y="10" width="1" height="1" fill="#3E8E5A"/></g></defs>
-<rect width="1000" height="300" rx="28" fill="#FFF6E2"/>
-<rect y="270" width="1000" height="30" fill="#E8F5E9"/><rect y="270" width="1000" height="4" fill="#BFE3C8"/>
-<rect class="tw" x="720" y="36" width="8" height="8" fill="#F6C84C"/>
-<rect class="tw" style="animation-delay:.6s" x="620" y="30" width="6" height="6" fill="#F0768F"/>
-<rect class="tw" style="animation-delay:1.2s" x="960" y="70" width="8" height="8" fill="#B79CF2"/>
-<g class="float"><g transform="translate(820 52) scale(8)" shape-rendering="crispEdges"><rect x="4" y="0" width="8" height="1" fill="#8a5a00"/><rect x="4" y="1" width="1" height="1" fill="#8a5a00"/><rect x="5" y="1" width="6" height="1" fill="#c98a00"/><rect x="11" y="1" width="1" height="1" fill="#8a5a00"/><rect x="4" y="2" width="8" height="1" fill="#d9a400"/><rect x="3" y="3" width="1" height="1" fill="#d9a400"/><rect x="4" y="3" width="2" height="1" fill="#ffe082"/><rect x="6" y="3" width="1" height="1" fill="#ff9800"/><rect x="7" y="3" width="5" height="1" fill="#ffe082"/><rect x="12" y="3" width="1" height="1" fill="#d9a400"/><rect x="2" y="4" width="1" height="1" fill="#d9a400"/><rect x="3" y="4" width="1" height="1" fill="#ffe082"/><rect x="4" y="4" width="2" height="1" fill="#ffb300"/><rect x="6" y="4" width="1" height="1" fill="#ff9800"/><rect x="7" y="4" width="5" height="1" fill="#ffb300"/><rect x="12" y="4" width="1" height="1" fill="#ffe082"/><rect x="13" y="4" width="1" height="1" fill="#d9a400"/><rect x="2" y="5" width="1" height="1" fill="#d9a400"/><rect x="3" y="5" width="3" height="1" fill="#ffb300"/><rect x="6" y="5" width="1" height="1" fill="#ff9800"/><rect x="7" y="5" width="6" height="1" fill="#ffb300"/><rect x="13" y="5" width="1" height="1" fill="#d9a400"/><rect x="2" y="6" width="1" height="1" fill="#d9a400"/><rect x="3" y="6" width="2" height="1" fill="#ffb300"/><rect x="5" y="6" width="6" height="1" fill="#fff3c4"/><rect x="11" y="6" width="2" height="1" fill="#ffb300"/><rect x="13" y="6" width="1" height="1" fill="#d9a400"/><rect x="2" y="7" width="1" height="1" fill="#d9a400"/><rect x="3" y="7" width="2" height="1" fill="#ffb300"/><rect x="5" y="7" width="1" height="1" fill="#fff3c4"/><rect x="6" y="7" width="1" height="1" fill="#ffe9a8"/><rect x="7" y="7" width="1" height="1" fill="#b36b00"/><rect x="8" y="7" width="1" height="1" fill="#ffe9a8"/><rect x="9" y="7" width="1" height="1" fill="#b36b00"/><rect x="10" y="7" width="1" height="1" fill="#fff3c4"/><rect x="11" y="7" width="2" height="1" fill="#ffb300"/><rect x="13" y="7" width="1" height="1" fill="#d9a400"/><rect x="2" y="8" width="1" height="1" fill="#d9a400"/><rect x="3" y="8" width="2" height="1" fill="#ffb300"/><rect x="5" y="8" width="1" height="1" fill="#fff3c4"/><rect x="6" y="8" width="1" height="1" fill="#b36b00"/><rect x="7" y="8" width="1" height="1" fill="#ffe9a8"/><rect x="8" y="8" width="1" height="1" fill="#b36b00"/><rect x="9" y="8" width="1" height="1" fill="#ffe9a8"/><rect x="10" y="8" width="1" height="1" fill="#fff3c4"/><rect x="11" y="8" width="2" height="1" fill="#ffb300"/><rect x="13" y="8" width="1" height="1" fill="#d9a400"/><rect x="2" y="9" width="1" height="1" fill="#d9a400"/><rect x="3" y="9" width="2" height="1" fill="#ffb300"/><rect x="5" y="9" width="6" height="1" fill="#fff3c4"/><rect x="11" y="9" width="2" height="1" fill="#ffb300"/><rect x="13" y="9" width="1" height="1" fill="#d9a400"/><rect x="2" y="10" width="1" height="1" fill="#d9a400"/><rect x="3" y="10" width="10" height="1" fill="#ffb300"/><rect x="13" y="10" width="1" height="1" fill="#d9a400"/><rect x="2" y="11" width="1" height="1" fill="#d9a400"/><rect x="3" y="11" width="1" height="1" fill="#ffe082"/><rect x="4" y="11" width="8" height="1" fill="#ffb300"/><rect x="12" y="11" width="1" height="1" fill="#ffe082"/><rect x="13" y="11" width="1" height="1" fill="#d9a400"/><rect x="3" y="12" width="10" height="1" fill="#d9a400"/></g></g>
-<text x="60" y="104" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="60" letter-spacing="-1.5" fill="#1A1410">Hi, I'm <tspan fill="#D23F5E">Kamolchanok</tspan></text>
-<rect class="cover" x="56" y="46" width="640" height="76" fill="#FFF6E2"/>
-<text class="fade" x="62" y="148" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="20" fill="#6B5A45">security research · LLM honeypots · threat intelligence</text>
-<g class="bee"><g transform="scale(5)" shape-rendering="crispEdges"><rect x="2" y="0" width="2" height="1" fill="#dbeafe"/><rect x="2" y="1" width="2" height="1" fill="#dbeafe"/><rect x="0" y="2" width="1" height="1" fill="#ffc107"/><rect x="1" y="2" width="1" height="1" fill="#1a1410"/><rect x="2" y="2" width="1" height="1" fill="#ffc107"/><rect x="3" y="2" width="1" height="1" fill="#1a1410"/><rect x="4" y="2" width="1" height="1" fill="#ffc107"/><rect x="5" y="2" width="1" height="1" fill="#1a1410"/><rect x="0" y="3" width="1" height="1" fill="#ffc107"/><rect x="1" y="3" width="1" height="1" fill="#1a1410"/><rect x="2" y="3" width="1" height="1" fill="#ffc107"/><rect x="3" y="3" width="1" height="1" fill="#1a1410"/><rect x="4" y="3" width="1" height="1" fill="#ffc107"/><rect x="5" y="3" width="1" height="1" fill="#1a1410"/><rect x="6" y="3" width="1" height="1" fill="#1a1410"/><rect x="0" y="4" width="1" height="1" fill="#ffc107"/><rect x="1" y="4" width="1" height="1" fill="#1a1410"/><rect x="2" y="4" width="1" height="1" fill="#ffc107"/><rect x="3" y="4" width="1" height="1" fill="#1a1410"/><rect x="4" y="4" width="1" height="1" fill="#ffc107"/><rect x="5" y="4" width="1" height="1" fill="#1a1410"/></g></g>
-<g class="sway" style="transform-origin:64.5px 296px;animation-delay:0.00s;animation-duration:2.6s"><g class="grow" style="transform-origin:64.5px 296px;animation-delay:0.00s"><use href="#f" style="--p:#F0768F;--q:#FBD3DD" transform="translate(40 219) scale(7)"/></g></g>
-<g class="sway" style="transform-origin:141.0px 296px;animation-delay:-0.45s;animation-duration:3.1s"><g class="grow" style="transform-origin:141.0px 296px;animation-delay:0.15s"><use href="#f" style="--p:#B79CF2;--q:#E4DCF8" transform="translate(120 230) scale(6)"/></g></g>
-<g class="sway" style="transform-origin:228.0px 296px;animation-delay:-0.90s;animation-duration:3.6s"><g class="grow" style="transform-origin:228.0px 296px;animation-delay:0.30s"><use href="#f" style="--p:#7DB8F0;--q:#DDEBFB" transform="translate(200 208) scale(8)"/></g></g>
-<g class="sway" style="transform-origin:317.5px 296px;animation-delay:-1.35s;animation-duration:2.6s"><g class="grow" style="transform-origin:317.5px 296px;animation-delay:0.45s"><use href="#f" style="--p:#F6C84C;--q:#F9E4A5" transform="translate(300 241) scale(5)"/></g></g>
-<g class="sway" style="transform-origin:451.0px 296px;animation-delay:-1.80s;animation-duration:3.1s"><g class="grow" style="transform-origin:451.0px 296px;animation-delay:0.60s"><use href="#f" style="--p:#7DB8F0;--q:#DDEBFB" transform="translate(430 230) scale(6)"/></g></g>
-<g class="sway" style="transform-origin:577.5px 296px;animation-delay:-2.25s;animation-duration:3.6s"><g class="grow" style="transform-origin:577.5px 296px;animation-delay:0.75s"><use href="#f" style="--p:#F0768F;--q:#FBD3DD" transform="translate(560 241) scale(5)"/></g></g>
-<g class="sway" style="transform-origin:701.0px 296px;animation-delay:-2.70s;animation-duration:2.6s"><g class="grow" style="transform-origin:701.0px 296px;animation-delay:0.90s"><use href="#f" style="--p:#F0768F;--q:#FBD3DD" transform="translate(680 230) scale(6)"/></g></g>
-<g class="sway" style="transform-origin:801.0px 296px;animation-delay:-3.15s;animation-duration:3.1s"><g class="grow" style="transform-origin:801.0px 296px;animation-delay:1.05s"><use href="#f" style="--p:#F6C84C;--q:#F9E4A5" transform="translate(780 230) scale(6)"/></g></g>
-<g class="sway" style="transform-origin:878.0px 296px;animation-delay:-3.60s;animation-duration:3.6s"><g class="grow" style="transform-origin:878.0px 296px;animation-delay:1.20s"><use href="#f" style="--p:#F0768F;--q:#FBD3DD" transform="translate(850 208) scale(8)"/></g></g>
-<g class="sway" style="transform-origin:956.0px 296px;animation-delay:-4.05s;animation-duration:2.6s"><g class="grow" style="transform-origin:956.0px 296px;animation-delay:1.35s"><use href="#f" style="--p:#B79CF2;--q:#E4DCF8" transform="translate(935 230) scale(6)"/></g></g>
-</svg>
+<p align="center">
+  <img src="assets/banner.svg" alt="Hi, I'm Kamolchanok. Pixel flowers, a honey jar and a bee." width="900">
+</p>
+
+I work on security tools that use AI, mostly honeypots: decoy machines that let attackers
+in so we can watch what they do.
+
+### What I'm into
+
+- **LLM-assisted honeypots** that stay convincing over a whole attack session
+- **Routing between AI agents** so each request goes to the cheapest one that can handle it
+- **Threat intelligence:** MITRE ATT&CK mapping, IOC extraction, detection rules
+- **Prompt-injection defence** for systems that read untrusted text
+
+### Featured project
+
+<p><a href="https://github.com/Kamolchanok-Saengtong/HydraPoT">
+  <img src="https://raw.githubusercontent.com/Kamolchanok-Saengtong/HydraPoT/main/assets/readme/banner.svg" alt="HydraPoT" width="640">
+</a></p>
+
+**[HydraPoT](https://github.com/Kamolchanok-Saengtong/HydraPoT)** is an SSH honeypot that sends
+each attacker command to the right agent: Cowrie, a local LLM or a cloud LLM. A trained router
+keeps it convincing while cutting the cloud bill.
+[Live demo](https://hydrapot.vercel.app/page.html)
+
+### Published
+
+**HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots**<br>
+Kamolchanok Saengtong, Chutirat Saengyingyongwattana, Sasin Janpuangtong, Norrathep Rattanavipanon<br>
+*Proceedings of the 21st Asian Internet Engineering Conference (AINTEC 2026)*, pp. 121–130<br>
+<a href="https://doi.org/10.1145/3858062.3858400"><img src="https://img.shields.io/badge/DOI-10.1145%2F3858062.3858400-F0768F?style=for-the-badge&labelColor=1A1410" alt="DOI 10.1145/3858062.3858400"></a>
+
+### Tools I use
+
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite"></a>
+  <a href="https://github.com/cowrie/cowrie"><img src="https://img.shields.io/badge/Cowrie-8A5A00" alt="Cowrie"></a>
+  <a href="https://attack.mitre.org/"><img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E" alt="MITRE ATT&CK"></a>
+  <a href="https://github.com/NVIDIA/NeMo-Guardrails"><img src="https://img.shields.io/badge/NeMo%20Guardrails-76B900?logo=nvidia&logoColor=white" alt="NVIDIA NeMo Guardrails"></a>
+</p>
