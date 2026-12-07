@@ -16,10 +16,7 @@ in so we can watch what they do.
 
 ### 🌷 What I'm into
 
-- **LLM-assisted honeypots** that stay convincing over a whole attack session
-- **Routing between AI agents** so each request goes to the cheapest one that can handle it
-- **Threat intelligence:** MITRE ATT&CK mapping, IOC extraction, detection rules
-- **Prompt-injection defence** for systems that read untrusted text
+- **Cybersecurity** Cloud Security, LLM Security, Network Security
 
 ### 🍯 Featured project
 
