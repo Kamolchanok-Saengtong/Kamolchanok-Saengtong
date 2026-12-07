@@ -20,14 +20,16 @@ in so we can watch what they do.
 
 ### 🍯 Featured project
 
-<p><a href="https://github.com/Kamolchanok-Saengtong/HydraPoT">
-  <img src="https://raw.githubusercontent.com/Kamolchanok-Saengtong/HydraPoT/main/assets/readme/banner.svg" alt="HydraPoT" width="640">
+<p align="center"><a href="https://github.com/Kamolchanok-Saengtong/HydraPoT">
+  <img src="hydrapot-card.svg" alt="HydraPoT sends every attacker command to the right agent: Cowrie, Local LLM or Cloud LLM." width="900">
 </a></p>
 
-**[HydraPoT](https://github.com/Kamolchanok-Saengtong/HydraPoT)** is an SSH honeypot that sends
-each attacker command to the right agent: Cowrie, a local LLM or a cloud LLM. A trained router
-keeps it convincing while cutting the cloud bill.
-[Live demo](https://hydrapot.vercel.app/page.html)
+<p align="center">
+  <b><a href="https://github.com/Kamolchanok-Saengtong/HydraPoT">HydraPoT</a></b> is an SSH honeypot that sends
+  each attacker command to the right agent: Cowrie, a local LLM or a cloud LLM.<br>
+  A trained router keeps it convincing while cutting the cloud bill.
+  <a href="https://hydrapot.vercel.app/page.html">Live demo</a>
+</p>
 
 <p align="center"><img src="divider-2.svg" alt="" width="900"></p>
 
